@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://torusapps.com/clone-my-voice/"><b>Download Clone my voice APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/clone-my-voice/privacy/">Privacy policy</a></p>
 
+<p align="center"><img src="screens/clone-my-voice-1.webp" width="220" alt="Create"> <img src="screens/clone-my-voice-2.webp" width="220" alt="Saved"> <img src="screens/clone-my-voice-3.webp" width="220" alt="Pronunciation"></p>
+
 ## About Clone my voice
 
 Clone my voice learns how you sound from ten short sentences you read aloud. Then type anything, and it speaks it back in your own voice.
