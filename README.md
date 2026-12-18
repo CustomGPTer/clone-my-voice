@@ -1,4 +1,4 @@
-<p align="center"><img src="screens/clone-my-voice-icon.svg" width="96" height="96" alt="Clone my voice icon"></p>
+<p align="center"><img src="screens/clone-my-voice-icon.png" width="96" height="96" alt="Clone my voice icon"></p>
 
 <h1 align="center">Clone my voice</h1>
 
