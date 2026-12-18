@@ -1,7 +1,7 @@
-## Clone my voice 1.0.7
+## Clone my voice 1.0.8
 
-- Fixes "The speech engine stopped because the speech engine crashed" after Generate and play test. Speech now generates on every phone.
-- Cancel still stops straight away and your recordings are kept.
+- New app icon and logo: three overlapping profiles in warm tones.
+- The new look carries through to the launch screen and Android's themed icons.
 
 Installs over the earlier version and keeps your voice and saved phrases.
 
